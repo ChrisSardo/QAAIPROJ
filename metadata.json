@@ -1,0 +1,5 @@
+{
+  "name": "Insights de Dados JMeter",
+  "description": "Um painel de análise abrangente para visualizar resultados de testes JMeter usando modelos de regressão linear.",
+  "requestFramePermissions": []
+}
